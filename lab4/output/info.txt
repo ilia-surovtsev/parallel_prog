@@ -1,0 +1,7 @@
+=== CUDA Matrix Multiplication Info ===
+Matrix size: 2000x2000
+Block size: 32x32
+Execution time: 0.107516 sec
+Task volume (Data): 12000000 elements
+Task volume (Ops): 16000000000 FLOP
+Performance: 148.82 GFLOPS
